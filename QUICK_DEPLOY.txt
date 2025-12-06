@@ -1,0 +1,82 @@
+═══════════════════════════════════════════════════════════════════
+  LINA'S TREASURES - QUICK DEPLOY GUIDE
+═══════════════════════════════════════════════════════════════════
+
+📍 YOUR FILES ARE HERE:
+/Users/manuelstagg/Documents/GitHub/linas-treasures-static
+
+═══════════════════════════════════════════════════════════════════
+  ⚡ DEPLOY IN 3 STEPS (15 MINUTES)
+═══════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 1: Update Backend URL (2 min)                             │
+└─────────────────────────────────────────────────────────────────┘
+
+1. Open: js/config.js
+2. Find: API_BASE_URL: 'https://YOUR-RINGLYPRO-URL.onrender.com'
+3. Replace with your actual RinglyPro URL
+4. Save
+
+Example:
+  API_BASE_URL: 'https://aiagent.ringlypro.com'
+
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 2: Push to GitHub (5 min)                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+1. Create repo: https://github.com/new
+   Name: linas-treasures-static
+   
+2. Run these commands:
+
+cd /Users/manuelstagg/Documents/GitHub/linas-treasures-static
+git remote add origin https://github.com/YOUR-USERNAME/linas-treasures-static.git
+git push -u origin main
+
+┌─────────────────────────────────────────────────────────────────┐
+│ STEP 3: Deploy to Render (10 min)                              │
+└─────────────────────────────────────────────────────────────────┘
+
+1. Go to: https://dashboard.render.com
+2. Click: "New +" → "Static Site"
+3. Connect GitHub repo: linas-treasures-static
+4. Settings:
+   • Name: linas-treasures
+   • Build Command: (empty)
+   • Publish Directory: .
+5. Click: "Create Static Site"
+6. Add Custom Domain: linastreasures.com
+7. Update DNS in GoHighLevel with Render's CNAME records
+8. Wait 10-30 minutes for DNS
+
+═══════════════════════════════════════════════════════════════════
+  ✅ YOUR SITE WILL BE LIVE AT:
+═══════════════════════════════════════════════════════════════════
+
+https://linastreasures.com
+https://linastreasures.com/catalog.html
+https://linastreasures.com/cart.html
+https://linastreasures.com/signup.html
+https://linastreasures.com/login.html
+
+═══════════════════════════════════════════════════════════════════
+  💰 COST: $0/month (FREE!)
+═══════════════════════════════════════════════════════════════════
+
+Static sites on Render are completely FREE!
+
+═══════════════════════════════════════════════════════════════════
+  📖 MORE HELP:
+═══════════════════════════════════════════════════════════════════
+
+• Full guide: Read START_HERE.md
+• Detailed steps: Read DEPLOY.md  
+• Project info: Read README.md
+
+═══════════════════════════════════════════════════════════════════
+  🚀 START NOW!
+═══════════════════════════════════════════════════════════════════
+
+Open js/config.js and update your backend URL!
+
