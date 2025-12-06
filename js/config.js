@@ -5,8 +5,8 @@
 // Example: 'https://ringlypro-crm.onrender.com'
 
 const CONFIG = {
-  // Backend API URL - UPDATE THIS!
-  API_BASE_URL: 'https://YOUR-RINGLYPRO-URL.onrender.com',
+  // Backend API URL - Points to your RinglyPro CRM
+  API_BASE_URL: 'https://aiagent.ringlypro.com',
 
   // API endpoint for Lina's Treasures
   API_ENDPOINT: '/api/linas-treasures',
